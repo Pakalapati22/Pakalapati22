@@ -205,8 +205,26 @@ I review generated changes and run the relevant tests before committing, then us
 
 <a name="contact"></a>
 
-## 🤝 Let's connect
+<img src="connect.svg" alt="Let's connect. Pick a button to start a conversation." width="100%">
 
-Have a .NET, Azure or full stack project in mind? Email me at **pakalapatinaresh6@gmail.com** or message me on [LinkedIn](https://www.linkedin.com/in/naresh-p-331939119/).
+<a href="mailto:pakalapatinaresh6@gmail.com?subject=Role%20for%20a%20.NET%20developer&amp;body=Hi%20Naresh%2C%0A%0ACompany%3A%0ARole%3A%0ALocation%20or%20remote%3A%0A"><img src="btn-role.svg" alt="Discuss a role" height="52"></a>
+<a href="mailto:pakalapatinaresh6@gmail.com?subject=Project%20idea&amp;body=Hi%20Naresh%2C%0A%0AWhat%20we%20are%20building%3A%0ATech%20stack%3A%0ATimeline%3A%0A"><img src="btn-project.svg" alt="Start a project" height="52"></a>
+<a href="https://www.linkedin.com/in/naresh-p-331939119/"><img src="btn-linkedin.svg" alt="Message on LinkedIn" height="52"></a>
+<a href="https://github.com/Pakalapati22/Pakalapati22/issues/new?title=Hello%20Naresh&amp;body=Hi%20Naresh%2C%20I%20found%20your%20profile%20and%20wanted%20to%20say..."><img src="btn-hello.svg" alt="Say hello on GitHub" height="52"></a>
+
+<br>
+
+Prefer to write directly? **pakalapatinaresh6@gmail.com**
 
 </div>
+
+<details>
+<summary><b>💬 What can I help with?</b></summary>
+<br>
+
+- **Slow SQL or endpoints:** finding the query behind the problem and tuning it
+- **Azure releases:** pipelines, feature toggles and phased rollouts
+- **Legacy .NET:** moving older ASP.NET applications toward ASP.NET Core and REST APIs
+- **AI in a .NET workflow:** Cursor rules, reusable `SKILL.md` files, and how to review generated code
+
+</details>
