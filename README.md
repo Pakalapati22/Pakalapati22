@@ -25,7 +25,7 @@
 
 ## 👨‍💻 About me
 
-I'm a full stack .NET developer with 6+ years of experience building web and cloud applications, and I use Cursor, Claude and GitHub Copilot in my development workflow. I design and refactor .NET Core microservices and REST APIs, deploy them to Azure, and troubleshoot production issues to keep services running.
+I'm a full stack .NET developer with 7+ years of experience building web and cloud applications, and I use Cursor, Claude and GitHub Copilot in my development workflow. I design and refactor .NET Core microservices and REST APIs, deploy them to Azure, and troubleshoot production issues to keep services running.
 
 - 🏢 Software Engineer at **GEICO**, previously at **Publix Super Markets** and **Cognizant**
 - 🎓 Master's in Computer Science, University of Central Missouri
