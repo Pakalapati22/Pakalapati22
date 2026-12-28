@@ -15,9 +15,13 @@
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pakalapatinaresh6@gmail.com)
 <img src="https://komarev.com/ghpvc/?username=Pakalapati22&label=Profile%20Views&color=1d2547&style=for-the-badge" alt="Profile views">
 
+**[About](#about) &nbsp;•&nbsp; [Experience](#experience) &nbsp;•&nbsp; [Work](#work) &nbsp;•&nbsp; [AI](#ai) &nbsp;•&nbsp; [Tech stack](#tech) &nbsp;•&nbsp; [Contact](#contact)**
+
 </div>
 
 ---
+
+<a name="about"></a>
 
 ## 👨‍💻 About me
 
@@ -28,6 +32,58 @@ I'm a full stack .NET developer with 6+ years of experience building web and clo
 - 📍 Overland Park, Kansas
 
 ---
+
+<a name="experience"></a>
+
+## 💼 Experience
+
+Click a role to see what I did there.
+
+<details open>
+<summary><b>Software Engineer, GEICO</b> (July 2024 to present)</summary>
+<br>
+
+- Deploy and support microservices on Azure and Kubernetes
+- Build ASP.NET Web API endpoints for internal reporting tools
+- Traced intermittent production outages to faulty SQL Server queries
+- Maintain Cursor project rules and reusable `SKILL.md` files
+- Review pull requests and mentor junior engineers
+
+</details>
+
+<details>
+<summary><b>Full Stack .NET Developer, Publix Super Markets</b> (January 2023 to July 2024)</summary>
+<br>
+
+- Built ASP.NET MVC and ASP.NET Core applications with Angular, jQuery and Kendo UI
+- Developed .NET Core microservices, REST APIs and WCF services
+- Added OAuth authentication and role claims
+- Created Jenkins and PowerShell pipelines for Azure deployments
+
+</details>
+
+<details>
+<summary><b>Software Developer, Cognizant</b> (June 2019 to November 2021)</summary>
+<br>
+
+- Built Angular and TypeScript interfaces backed by ASP.NET REST APIs
+- Refactored legacy C# data access code to reduce database deadlocks
+- Automated CI builds in Jenkins and TFS
+
+</details>
+
+<details>
+<summary><b>Software Developer Intern, Cognizant</b> (January to April 2019)</summary>
+<br>
+
+- Helped migrate Classic ASP applications to ASP.NET Core and Angular
+- Tuned SQL Server queries and added indexes to speed up reports
+
+</details>
+
+---
+
+<a name="work"></a>
 
 ## 🚀 What I've worked on
 
@@ -78,6 +134,8 @@ A prototype web app for turning a resume into an editable, streaming-style portf
 
 ---
 
+<a name="ai"></a>
+
 ## 🤖 How I work with AI
 
 | Tool | How I use it |
@@ -89,6 +147,8 @@ A prototype web app for turning a resume into an editable, streaming-style portf
 I review generated changes and run the relevant tests before committing, then use code review feedback to improve the instructions.
 
 ---
+
+<a name="tech"></a>
 
 ## 💻 Tech stack
 
@@ -142,6 +202,8 @@ I review generated changes and run the relevant tests before committing, then us
 ---
 
 <div align="center">
+
+<a name="contact"></a>
 
 ## 🤝 Let's connect
 
