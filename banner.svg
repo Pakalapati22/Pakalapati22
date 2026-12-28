@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Naresh Pakalapati, Full Stack .NET Developer">
+<style>text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#12264d;text-anchor:middle}.x{font-size:23px;opacity:0}@keyframes c{0%{opacity:0}3%,22%{opacity:1}25%,100%{opacity:0}}.l0{animation:c 16s 0s infinite backwards}.l1{animation:c 16s 4s infinite backwards}.l2{animation:c 16s 8s infinite backwards}.l3{animation:c 16s 12s infinite backwards}@media(prefers-reduced-motion:reduce){.x{animation:none}.l0{opacity:1}}</style>
+<rect width="1200" height="300" rx="14" fill="#eef4ff"/>
+<path d="M0 245 300 190 600 245 900 190 1200 245V286a14 14 0 0 1-14 14H14a14 14 0 0 1-14-14Z" fill="#bcd5ff"/>
+<path d="M0 272 300 217 600 272 900 217 1200 272V286a14 14 0 0 1-14 14H14a14 14 0 0 1-14-14Z" fill="#2f6bd8"/>
+<text x="600" y="78" font-size="58" font-weight="700">Naresh Pakalapati</text><text x="600" y="126" font-size="32" font-weight="600">Full Stack .NET Developer</text>
+<text class="x l0" x="600" y="168">REST APIs and microservices in ASP.NET Core</text><text class="x l1" x="600" y="168">Angular and React front ends in TypeScript</text><text class="x l2" x="600" y="168">Azure deployments and production support</text><text class="x l3" x="600" y="168">C#, SQL Server and Entity Framework</text></svg>
