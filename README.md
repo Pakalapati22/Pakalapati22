@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Naresh Pakalapati, Full Stack .NET Developer" width="100%">
+<img src="banner.svg" alt="Naresh Pakalapati, Full Stack .NET Developer" width="100%">
 
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg">
-  <img src="assets/card-light.svg" alt="Application stack and profile card" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="card-dark.svg">
+  <img src="card-light.svg" alt="Application stack and profile card" width="100%">
 </picture>
 
 <br><br>
@@ -118,6 +118,8 @@ I review generated changes and run the relevant tests before committing, then us
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Pakalapati22&theme=github-dark-blue&hide_border=true">
   <img src="https://streak-stats.demolab.com?user=Pakalapati22&hide_border=true" alt="GitHub contribution streak">
 </picture>
+
+<br><br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pakalapati22/Pakalapati22/output/snake-dark.svg">
